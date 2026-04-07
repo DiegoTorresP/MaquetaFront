@@ -1,0 +1,21 @@
+.titulo {
+			text-align: center;
+			font-size: 100px;
+			color: seagreen;
+		}
+
+
+.imagenes {
+		border-radius: 20px;
+		height: 500px;
+	}
+
+
+	@font-face {
+    font-family: 'oswaldregular';
+    src: url('oswald-variablefont_wght-webfont.woff2') format('woff2'),
+         url('oswald-variablefont_wght-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
