@@ -1,168 +1,245 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Mi nuevo sitio web</title>
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi nuevo sitio web</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" type="text/css" href="assets/css/style.css">
 
-<style>
-  @font-face {
-    font-family: 'oswaldregular';
-    src: url('oswald-variablefont_wght-webfont.woff2') format('woff2'),
-         url('oswald-variablefont_wght-webfont.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
+  <style>
+    @font-face {
+      font-family: 'oswaldregular';
+      src: url('/assets/fonts/oswald-variablefont_wght-webfont.woff2') format('woff2'),
+        url('oswald-variablefont_wght-webfont.woff') format('woff');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
 
+    }
+
+    body {
+      font-family: 'oswaldregular';
+      background-color: #f4f1ea;
+    }
+
+
+    .footer {
+      font-family: 'oswaldregular';
+      font-size: 18px;
+      color: cadetblue;
+    }
+
+
+    .card-custom {
+      border-radius: 25px;
+      border: none;
+      overflow: hidden;
+      height: 100%;
+    }
+
+    .bg-cyan {
+      background-color: #20b2bc;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .slogan-text {
+      font-weight: 700;
+      font-size: 2.5rem;
+      line-height: 1.2;
+    }
+
+    .img-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Overlay de texto sobre la primera imagen */
+    .image-overlay-container {
+      position: relative;
+    }
+
+    .text-overlay {
+      position: absolute;
+      top: 20%;
+      left: 10%;
+      right: 10%;
+      color: #00f2ff;
+      /* Color cian vibrante del texto */
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+      font-weight: bold;
+    }
+
+    .footer-custom {
+      border-radius: 50px;
+      /* Bordes muy redondeados tipo cápsula */
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      /* Un borde casi imperceptible */
+      letter-spacing: 0.5px;
+    }
+
+    /* Opcional: Ajuste para pantallas pequeñas */
+    @media (max-width: 768px) {
+      .footer-custom {
+        border-radius: 20px;
+        /* Menos redondeado en móviles para ganar espacio */
+        padding: 20px !important;
+      }
+
+      .footer-custom p {
+        font-size: 0.75rem;
+        /* Texto un poco más pequeño en móvil */
+      }
+    }
+        /* pinta el texto del enlace activo */
+.nav-link.active {
+    color: #50dbe2 !important; /* Azul Aqua */
+    font-weight: bold; /* Opcional: para que resalte más al estar activo */
 }
 
-  body {
-    font-family: 'oswaldregular';
-  }
+/*  color cambia cuando el usuario pasa el mouse (hover) */
+.nav-link:hover {
+    color: #50dbe2 !important;
+}
 
-
-  .footer {
-    font-family: 'oswaldregular';
-    font-size: 18px;
-    color: cadetblue;
-  }
-  
-</style>
+/* Si es un dropdown  */
+.dropdown-toggle.active::after {
+    border-top-color: #50dbe2 !important;
+}
+  </style>
 
 
 </head>
+
 <body>
-	<!-- Inicia barra de navegación-->
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <!-- Inicia barra de navegación-->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">      
+      <img src="assets/img/ActRaticulas.png" alt="creaciones 3DH logo" width="30" height="30" class="d-inline-block align-text-top">
+    </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"  role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Tienda
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="coleccionables.html">Coleccionables</a></li>
+              <li><a class="dropdown-item" href="decoracion_y_hogar.html">Decoraci&oacuten y Hogar</a></li>
+              <li><a class="dropdown-item" href="accesorios.html">Accesorios</a></li>
+            </ul>
+          </li>
+
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Servicio de Impresi&oacuten
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="formulario_cotizacion.html">Formulario de cotizaci&oacuten</a></li>
+              <li><a class="dropdown-item" href="catalogo_materiales.html">Cat&aacutelogo de materiales</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="guia_envio.html">Gu&iacutea para envío de archivos</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Nosotros
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+              <li><a class="dropdown-item" href="proceso.html">Proceso</a></li>
+              <li><a class="dropdown-item" href="tecnicas.html">T&eacutecnicas de Impresi&oacuten</a></li>
+
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="trabajos_terminados.html">Trabajos terminados</a>
+          </li>
+
+
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- Cierra barra de navegación-->
+  <!--Inicia carrusel-->
+
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="row g-4">
+          <div class="col-12">
+            <div class="card-custom image-overlay-container">
+              <img src="/assets/img/estrella.png" class="img-fluid" alt="Circuitos F1">
+              <div class="text-overlay">
+                <h3>Especialistas en impresión 3D y diseño digital en Dolores Hidalgo.</h3>
+                <p>Convertimos tus conceptos más complejos en piezas tangibles con acabados de alta calidad.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="card-custom bg-cyan">
+              <h2 class="slogan-text text-center">“Donde tus ideas cobran dimensión”</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="card-custom img-container">
+          <img src="/assets/img/globo.png" alt="Figuras 3D Doradas">
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!--Finaliza carrusel-->
+
+
+
+  </div>
+
+  </div>
+
+
   <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Inicio</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="Contacto" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Tienda
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="coleccionables.html">Coleccionables</a></li>
-            <li><a class="dropdown-item" href="decoracion_y_hogar.html">Decoraci&oacuten y Hogar</a></li>
-            <li><a class="dropdown-item" href="accesorios.html">Accesorios</a></li>
-          </ul>
-        </li>
 
 
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="Contacto" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Servicio de Impresi&oacuten
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="formulario_cotizacion.html">Formulario de cotizaci&oacuten</a></li>
-            <li><a class="dropdown-item" href="catalogo_materiales.html">Cat&aacutelogo de materiales</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="guia_envio.html">Gu&iacutea para envío de archivos</a></li>
-          </ul>
-        </li>
-
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="Contacto" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Nosotros
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="historia.html">Historia</a></li>
-            <li><a class="dropdown-item" href="proceso.html">Proceso</a></li>
-            <li><a class="dropdown-item" href="tecnicas.html">T&eacutecnicas de Impresi&oacuten</a></li>
-            
-          </ul>
-        </li>
-  
-        <li class="nav-item">
-          <a class="nav-link" href="contacto.html">Contacto</a>
-       </li>
-
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="trabajos_terminados.html">Trabajos terminados</a>
-        </li>
 
 
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
-    </div>
   </div>
-</nav>
-	<!-- Cierra barra de navegación-->
-	<!--Inicia carrusel-->
 
-<div id="carouselExampleIndicators" class="carousel slide">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="assets/img/estrella.png" class="d-block w-100" alt="Persona con una estrella">
-    </div>
-    <div class="carousel-item">
-      <img src="assets/img/luna.png" class="d-block w-100" alt=".Persona con luna">
-    </div>
-    <div class="carousel-item">
-      <img src="assets/img/globo.png" class="d-block w-100" alt="Personas con globo rojo">
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
-
-	<!--Finaliza carrusel-->
-
-	<!--Inicia galeria-->
-
-<div class="container text-center">
-	<h1 class="titulo">Inicio</h1>
-	<div class="row">
-		<div class="col">
-			<img class="imagenes img-fluid" src="assets/img/pesca.png">
-		</div>
-		<div class="col">
-			<img class="imagenes img-fluid" src="assets/img/globo.png">
-		</div>
-		<div class="col">
-			<img class="imagenes img-fluid" src="assets/img/estrella.png">
-		</div>
-	</div>
-</div>
-
-	<!--Finalzia galeria-->
-	
-
-  
-</div>
-
-</div>
-
-
-	<div class="container-fluid">
-		
-		
-		
-
-	</div>
-	
-<!-- Columnas
+  <!-- Columnas
 <div class="container text-center">
   <div class="row">
     <div class="col">
@@ -193,20 +270,25 @@
 
 
 
-<div class="container text-center">
-  <footer>
-        <p class="footer">© 2026 Creaciones 3DH</p>
-      
-      <li class="nav-item">
-          <a class="footer" class="nav-link active" aria-current="page" href="mapa_sitio.html">Mapa de sitio</a>
-        </li>
-    </footer>
-</div>
+  <footer class="container mb-4">
+    <div class="row">
+      <div class="col-12">
+        <div class="footer-custom bg-white shadow-sm p-3 text-center">
+          <p class="mb-0 text-muted small">
+            &copy; 2026 Creaciones 3DH. Todos los derechos reservados. Los modelos 3D proporcionados por el cliente para
+            su impresión son responsabilidad del mismo en términos de derechos de autor.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
 
 
 
-
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
 
 </body>
+
 </html>

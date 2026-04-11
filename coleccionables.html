@@ -6,77 +6,258 @@
 	<title>Mi nuevo sitio web</title>
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+  <style>
+    @font-face {
+      font-family: 'oswaldregular';
+      src: url('/assets/fonts/oswald-variablefont_wght-webfont.woff2') format('woff2'),
+        url('oswald-variablefont_wght-webfont.woff') format('woff');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+
+    }
+
+    body {
+      font-family: 'oswaldregular';
+      background-color: #f4f1ea;
+    }
+
+
+    .footer {
+      font-family: 'oswaldregular';
+      font-size: 18px;
+      color: cadetblue;
+    }
+
+
+    .card-custom {
+      border-radius: 25px;
+      border: none;
+      overflow: hidden;
+      height: 100%;
+    }
+
+    .bg-cyan {
+      background-color: #20b2bc;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .slogan-text {
+      font-weight: 700;
+      font-size: 2.5rem;
+      line-height: 1.2;
+    }
+
+    .img-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Overlay de texto sobre la primera imagen */
+    .image-overlay-container {
+      position: relative;
+    }
+
+    .text-overlay {
+      position: absolute;
+      top: 20%;
+      left: 10%;
+      right: 10%;
+      color: #00f2ff;
+      /* Color cian vibrante del texto */
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+      font-weight: bold;
+    }
+
+    .footer-custom {
+      border-radius: 50px;
+      /* Bordes muy redondeados tipo cápsula */
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      /* Un borde casi imperceptible */
+      letter-spacing: 0.5px;
+    }
+
+    /* Opcional: Ajuste para pantallas pequeñas */
+    @media (max-width: 768px) {
+      .footer-custom {
+        border-radius: 20px;
+        /* Menos redondeado en móviles para ganar espacio */
+        padding: 20px !important;
+      }
+
+      .footer-custom p {
+        font-size: 0.75rem;
+        /* Texto un poco más pequeño en móvil */
+      }
+    }
+    /* pinta el texto del enlace activo */
+.nav-link.active {
+    color: #50dbe2 !important; /* Azul Aqua */
+    font-weight: bold; /* Opcional: para que resalte más al estar activo */
+}
+
+/*  color cambia cuando el usuario pasa el mouse (hover) */
+.nav-link:hover {
+    color: #50dbe2 !important;
+}
+
+/* Si es un dropdown  */
+.dropdown-toggle.active::after {
+    border-top-color: #50dbe2 !important;
+}
+  </style>
 
 </head>
 <body>
 
 	<!-- Inicia barra de navegación-->
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Inicio</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="Contacto" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Tienda
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="coleccionables.html">Coleccionables</a></li>
-            <li><a class="dropdown-item" href="decoraciones_y_hogar.html">Decoraci&oacuten y Hogar</a></li>
-            <li><a class="dropdown-item" href="accesorios.html">Accesorios</a></li>
-          </ul>
-        </li>
+  <!-- Inicia barra de navegación-->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">      
+      <img src="assets/img/ActRaticulas.png" alt="creaciones 3DH logo" width="30" height="30" class="d-inline-block align-text-top">
+    </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Tienda
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="">Coleccionables</a></li>
+              <li><a class="dropdown-item" href="decoracion_y_hogar.html">Decoraci&oacuten y Hogar</a></li>
+              <li><a class="dropdown-item" href="accesorios.html">Accesorios</a></li>
+            </ul>
+          </li>
 
 
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="Contacto" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Servicio de Impresi&oacuten
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="formulario_cotizacion.html">Formulario de cotizaci&oacuten</a></li>
-            <li><a class="dropdown-item" href="catalogo_materiales.html">Cat&aacutelogo de materiales</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="guia_envio.html">Gu&iacutea para envío de archivos</a></li>
-          </ul>
-        </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"  role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Servicio de Impresi&oacuten
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="formulario_cotizacion.html">Formulario de cotizaci&oacuten</a></li>
+              <li><a class="dropdown-item" href="catalogo_materiales.html">Cat&aacutelogo de materiales</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="guia_envio.html">Gu&iacutea para envío de archivos</a></li>
+            </ul>
+          </li>
 
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="Contacto" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Nosotros
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="historia.html">Historia</a></li>
-            <li><a class="dropdown-item" href="proceso.html">Proceso</a></li>
-            <li><a class="dropdown-item" href="tecnicas.html">T&eacutecnicas de Impresi&oacuten</a></li>
-            
-          </ul>
-        </li>
-  
-        <li class="nav-item">
-          <a class="nav-link" href="contacto.html">Contacto</a>
-       </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Nosotros
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+              <li><a class="dropdown-item" href="proceso.html">Proceso</a></li>
+              <li><a class="dropdown-item" href="tecnicas.html">T&eacutecnicas de Impresi&oacuten</a></li>
 
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="trabajos_terminados.html">Trabajos terminados</a>
-        </li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link"  href="trabajos_terminados.html">Trabajos terminados</a>
+          </li>
 
 
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
     </div>
-  </div>
-</nav>
+  </nav>
 	<!-- Cierra barra de navegación-->
 
-<h1>Coleccionables</h1>
+<section class="container my-5">
+    <div class="row mb-4">
+        <div class="col-12 text-center">
+            <h2 class="display-6 fw-bold text-uppercase" style="letter-spacing: 2px; color: #0b1a2a;">Coleccionables</h2>
+        </div>
+    </div>
 
+    <div class="row mb-5 justify-content-center">
+        <div class="col-11 col-md-12">
+            <div class="bg-info-custom p-3 text-center rounded-4 shadow-sm" style="background: #1fb7c5;">
+                <p class="mb-0 text-white fw-medium">
+                    Figuras de edición limitada, desde fan-art de anime hasta bustos hiperrealistas. 
+                    Cada pieza cuenta con un nivel de detalle premium y opción de acabado artesanal."
+                </p>
+            </div>
+        </div>
+    </div>
 
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 border-0 bg-transparent">
+                <img src="assets/img/hamburguesa.jpg" class="img-fluid rounded-4 mb-3 custom-img-shadow" alt="Figura Hamburguesa">
+                <div class="card-body bg-white rounded-4 shadow-sm p-4">
+                    <p class="card-text text-muted small text-center">
+                        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 border-0 bg-transparent">
+                <img src="assets/img/combi.jpg" class="img-fluid rounded-4 mb-3 custom-img-shadow" alt="Combi Sabritas">
+                <div class="card-body bg-white rounded-4 shadow-sm p-4">
+                    <p class="card-text text-muted small text-center">
+                        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 border-0 bg-transparent">
+                <img src="assets/img/armadura.jpg" class="img-fluid rounded-4 mb-3 custom-img-shadow" alt="Figura Armadura">
+                <div class="card-body bg-white rounded-4 shadow-sm p-4">
+                    <p class="card-text text-muted small text-center">
+                        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+  <footer class="container mb-4">
+    <div class="row">
+      <div class="col-12">
+        <div class="footer-custom bg-white shadow-sm p-3 text-center">
+          <p class="mb-0 text-muted small">
+            &copy; 2026 Creaciones 3DH. Todos los derechos reservados. Los modelos 3D proporcionados por el cliente para
+            su impresión son responsabilidad del mismo en términos de derechos de autor.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
 </body>
 </html>
